@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Budget 2026",
+  "description": "An elegant 2026 calendar-based budget manager and daily expense tracker designed with Jetpack Compose.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

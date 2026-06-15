@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Golden Coin Boundary -->
+    <path
+        android:strokeColor="#FFD54F"
+        android:strokeWidth="3.5"
+        android:fillColor="#FFE082"
+        android:pathData="M 54 28 C 39.64 28, 28 39.64, 28 54 C 28 68.36, 39.64 80, 54 80 C 68.36 80, 80 68.36, 80 54 C 80 39.64, 68.36 28, 54 28 Z" />
+
+    <!-- Innermore Detailed Coin Accent Group -->
+    <path
+        android:strokeColor="#FFC107"
+        android:strokeWidth="1.5"
+        android:fillColor="#FFCA28"
+        android:pathData="M 54 32 C 41.85 32, 32 41.85, 32 54 C 32 66.15, 41.85 76, 54 76 C 66.15 76, 76 66.15, 76 54 C 76 41.85, 66.15 32, 54 32 Z" />
+
+    <!-- Indian Rupee (₹) Symbol path inside gold coin -->
+    <path
+        android:fillColor="#E65100"
+        android:pathData="M 44.5,43 L 61,43 M 44.5,47.5 L 63.5,47.5 M 44.5,43 L 53.5,43 C 58,43 58,54.5 53.5,54.5 L 44,54.5 M 50,54.5 L 61.5,67"
+        android:strokeColor="#BF360C"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
